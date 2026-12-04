@@ -55,4 +55,4 @@ https://restorelantern.bemajestic117.chatgpt.site
 
 ## License
 
-MIT for project source. Dependencies retain their respective licenses. No affiliation with PocketBase is implied.
+MIT for project source. Dependencies retain their respective licenses; see [third-party notices](public/THIRD-PARTY-NOTICES.txt). No affiliation with PocketBase is implied.

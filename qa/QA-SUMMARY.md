@@ -17,5 +17,5 @@
 - No physical iPhone, Safari or low-memory device benchmark was performed.
 - No broad penetration test, full restore, S3-content test or multi-version PocketBase certification.
 - Public deployment verified in the cloud browser: the missing-attachment example produced SQLite PASS, attachment FAIL and recovery UNVERIFIED, confirming the worker/WASM paths work on the host. Browser extension log errors were unrelated to the application.
-- CI workflow is prepared; no GitHub Actions run is claimed until a repository exists.
+- Public GitHub source clone installed, passed all 21 tests and built successfully. GitHub Actions Verify run 47390313377 completed successfully for app commit adf0301cba8c47bd6bca4a2c956277309a80077a.
 - No conversion, willingness-to-pay or revenue evidence exists for this prototype.

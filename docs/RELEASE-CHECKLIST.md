@@ -13,9 +13,13 @@ A weak Kiro contribution can disqualify an entry. The initial scanner was Codex-
 
 ## Required before submission
 - [x] Final audited Kiro changes and provenance.
-- [ ] Public GitHub repository with source, license, .kiro and setup instructions.
+- [x] Public GitHub repository with source, detected MIT license, root .kiro and setup instructions: https://github.com/pixlite-tools/restorelantern
 - [x] Working public application URL verified; keep it free through judging (29 January 2027).
 - [ ] Public YouTube video under three minutes showing real operation.
-- [ ] Owner approval for publication and submission.
+- [x] English narrated demo rendered: 129.2 seconds, 1920x1080 H.264/AAC, English captions. Real application captures and report rendering were visually reviewed; local speech transcription matched the intended script after correcting technical-name recognition.
+- [x] Code/app publication approved and completed. Public video publication approved after review copy delivery.
+- [ ] Owner approval for final competition submission, after the filled form is reviewable.
 
-Owner explicitly authorized public code and app publication. The app is live; GitHub publication awaits corrected authentication. No subscription, paid runtime or final submission has been authorized.
+GitHub Actions Verify run 47390313377 completed successfully for app commit adf0301cba8c47bd6bca4a2c956277309a80077a. A clean clone also passed npm ci, all 21 tests and npm run build.
+
+One English narration was generated using 1,886 existing ElevenLabs credits, within the owner's 2,000-credit cap. No subscription, new credit purchase or paid runtime was created. Final competition submission remains unauthorized.
