@@ -6,7 +6,7 @@ RestoreLantern — The database survived. Did the attachments?
 ## Links
 - Working app: https://restorelantern.bemajestic117.chatgpt.site/
 - Public source, MIT: https://github.com/pixlite-tools/restorelantern
-- YouTube demo: awaiting authorized upload; insert only the verified published URL.
+- YouTube demo: https://www.youtube.com/watch?v=hYJkJ9GJnlU
 
 ## One sentence
 A browser-local PocketBase backup inspector that reveals missing attachments even when the SQLite database passes integrity checks.
@@ -57,7 +57,10 @@ JavaScript, Vite, fflate, sql.js, SQLite WebAssembly, Web Workers, Node.js tests
 5. To verify source: npm ci, npm test, npm run build. The .kiro folder is at the repository root.
 
 ## Remaining gate
-The 129.2-second English narrated demo is rendered and reviewed. Public video upload and the final Devpost form remain to be completed. Final competition submission has not been authorized.
+The 129.2-second English narrated demo is public and reviewed. Devpost draft 1334575 is filled: English story, Frankenstein category, public app/source/video, Kiro provenance, judge instructions, the owner's survey answers, branded cover and four captioned gallery images. Preview: https://devpost.com/software/restorelantern. Only final owner review and submission approval remain; the competition entry has not been submitted.
+
+## Media provenance
+The cover and comparison artwork use AI-generated visuals. The comparison is labeled as illustrated. Two original application captures are supplied separately, with synthetic data and explicit PASS/FAIL/UNVERIFIED results. Narration uses ElevenLabs George; English captions are burned into the video. See media/README.md.
 
 ## Demo script — target 120–150 seconds
 0–15s: “A backup can contain a healthy database and still lose the files your application needs. This is RestoreLantern.”

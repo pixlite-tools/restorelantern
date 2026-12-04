@@ -53,6 +53,18 @@ The initial scanner was prepared with Codex. Kiro CLI 3.8.2 created the printabl
 
 https://restorelantern.bemajestic117.chatgpt.site
 
+## Demo video
+
+https://www.youtube.com/watch?v=hYJkJ9GJnlU
+
+## Project presentation
+
+Devpost draft preview: https://devpost.com/software/restorelantern
+
+![RestoreLantern cover](docs/media/restorelantern-cover-premium.png)
+
+Cover artwork is AI-generated. [Media provenance and original captures](docs/media/README.md) distinguish presentation illustrations from actual application evidence.
+
 ## License
 
 MIT for project source. Dependencies retain their respective licenses; see [third-party notices](public/THIRD-PARTY-NOTICES.txt). No affiliation with PocketBase is implied.
