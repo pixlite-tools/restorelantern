@@ -1,0 +1,105 @@
+(node:51) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:51) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=8
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=91
+[tool] Read File
+[tool] status: InProgress
+[tool] Read File
+[tool] status: InProgress
+[tool] List Directory
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+[tool] status: Completed
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=60
+Writing specs first.
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=830
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=1687
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=26
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=202
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The standalone printable HTML report is in. `npm test` passes all 19 tests (12 existing, 7 new), and `npm run build` succeeds. I didn't run the browser check or open a print preview, so the download button and the printed layout are untested in a real browser.
+
+The initial app was written with Codex, and `docs/KIRO-USAGE.md` and the README say so. The specs, `src/report.js`, the tests and the button wiring are the Kiro contribution.
+
+**What the report does**
+- It is one English HTML file built from the structured result in the browser. It has no scripts or external URLs, and it carries a Content-Security-Policy meta tag.
+- It shows the overall status and each check status as separate PASS, FAIL or UNVERIFIED text labels. It also shows the archive SHA-256, check time, checker version and records scanned.
+- It lists every attachment reference with collection, record, field, filename and Present or Missing. When there are none, it says so.
+- Every dynamic value is escaped, and an unknown status is shown as UNVERIFIED.
+- It has privacy and scope warnings. It says the check is static and not a restore, and that it doesn't show an application can be recovered. When nothing fails, it reads "No check failed. Application recovery is UNVERIFIED."
+- Print CSS wraps long filenames, keeps table rows and check blocks from splitting across pages, and repeats the table header on each page.
+
+**New tests** (`tests/report.test.js`)
+- Script and HTML injected into collection, record, field, filename and check text come out inert.
+- A forged status value can't inject into class names.
+- All 1,234 references appear, not just 200.
+- Empty lists render explicit text, and `undefined` or `{}` input doesn't throw.
+- The healthy fixture gives UNVERIFIED overall, with no recovery claim.
+- The missing-attachment fixture gives FAIL with a Missing row.
+- The output contains no external URLs, scripts or images, and it includes the print CSS.
+
+**Files**
+- Added: `.kiro/specs/printable-report/{requirements,design,tasks}.md`, `src/report.js`, `tests/report.test.js`
+- Modified: `index.html` (Download HTML report button; the JSON button is now labelled "Download JSON report"), `src/main.js` (shared download helper, wired to the current result), `src/style.css`, `README.md`, `docs/KIRO-USAGE.md`
+
+Tasks 1–6 are ticked. Task 7, the browser and print-preview check, is left unticked for you. `scripts/browser-check.cjs` doesn't reference the download button, so the button rename shouldn't affect it.[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=180
+

@@ -1,0 +1,18 @@
+{
+  "pocketbaseVersion": "0.36.1",
+  "origin": "PocketBase built-in POST /api/backups",
+  "removedAttachment": "storage/pbc_1615648943/j01n0fo0mnr401s/handover_dhwmogbu4a.txt",
+  "databaseSHA256": "f19e01564e47703f533edd1dece3da7ab0178ddbc5810ac1e4427986ebba428b",
+  "files": [
+    "auxiliary.db",
+    "auxiliary.db-shm",
+    "auxiliary.db-wal",
+    "data.db",
+    "data.db-shm",
+    "data.db-wal",
+    "storage/pbc_1615648943/j01n0fo0mnr401s/handover_dhwmogbu4a.txt",
+    "storage/pbc_1615648943/j01n0fo0mnr401s/handover_dhwmogbu4a.txt.attrs",
+    "types.d.ts"
+  ],
+  "privacy": "All records and attachments are synthetic. Backup contains a disposable synthetic superuser."
+}

@@ -1,0 +1,34 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> restorelantern@0.1.0 test
+> node --test tests/*.test.js
+
+✔ real built-in PocketBase backup passes database and selected file checks (67.052403ms)
+✔ missing attachment fails despite the identical healthy database (89.71279ms)
+✔ unsafe paths are rejected (0.334919ms)
+✔ path traversal archive fails before SQLite (3.138455ms)
+✔ non ZIP and truncated ZIP fail (5.166172ms)
+✔ nonempty WAL is refused instead of checking incomplete database (84.497199ms)
+✔ spoofed local filename fails (0.498099ms)
+✔ declared expansion limit rejects a tiny compressed bomb (0.720049ms)
+✔ corrupt database checksum is refused before SQL queries (17.885461ms)
+✔ missing database yields actionable error (0.647422ms)
+✔ multi-file PocketBase metadata reconciles all references (28.157574ms)
+✔ unsafe file reference fails even inside a valid SQLite database (22.907161ms)
+✔ escapes injected markup in every untrusted field (1.858094ms)
+✔ unknown status values cannot inject class names (0.29598ms)
+✔ lists every reference, not only the first 200 (5.947795ms)
+✔ empty lists render explicit text and valid structure (0.854825ms)
+✔ complete real fixture: UNVERIFIED overall, evidence fields, no recovery claim (51.106141ms)
+✔ failing real fixture reports FAIL and the missing attachment (24.213295ms)
+✔ report is standalone and print-ready (21.026848ms)
+✔ failure dominance holds across all supplied overall status values (0.554235ms)
+✔ overall report never claims PASS for a static inspection (0.449464ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 480.422236

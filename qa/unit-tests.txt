@@ -1,0 +1,33 @@
+
+> restorelantern@0.1.0 test
+> node --test tests/*.test.js
+
+✔ real built-in PocketBase backup passes database and selected file checks (79.945469ms)
+✔ missing attachment fails despite the identical healthy database (85.362979ms)
+✔ unsafe paths are rejected (1.372917ms)
+✔ path traversal archive fails before SQLite (3.271528ms)
+✔ non ZIP and truncated ZIP fail (5.67521ms)
+✔ nonempty WAL is refused instead of checking incomplete database (121.236109ms)
+✔ spoofed local filename fails (1.261225ms)
+✔ declared expansion limit rejects a tiny compressed bomb (1.218161ms)
+✔ corrupt database checksum is refused before SQL queries (24.584057ms)
+✔ missing database yields actionable error (0.681307ms)
+✔ multi-file PocketBase metadata reconciles all references (29.410985ms)
+✔ unsafe file reference fails even inside a valid SQLite database (28.824266ms)
+✔ escapes injected markup in every untrusted field (2.140039ms)
+✔ unknown status values cannot inject class names (0.448681ms)
+✔ lists every reference, not only the first 200 (8.891541ms)
+✔ empty lists render explicit text and valid structure (0.506751ms)
+✔ complete real fixture: UNVERIFIED overall, evidence fields, no recovery claim (97.130516ms)
+✔ failing real fixture reports FAIL and the missing attachment (24.677339ms)
+✔ report is standalone and print-ready (18.221474ms)
+✔ failure dominance holds across all supplied overall status values (0.492969ms)
+✔ overall report never claims PASS for a static inspection (0.240889ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 849.890833

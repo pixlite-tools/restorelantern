@@ -1,0 +1,92 @@
+✔ escapes injected markup in every untrusted field (4.657374ms)
+✔ unknown status values cannot inject class names (0.427425ms)
+✔ lists every reference, not only the first 200 (4.570339ms)
+✔ empty lists render explicit text and valid structure (0.32453ms)
+✔ complete real fixture: UNVERIFIED overall, evidence fields, no recovery claim (76.736958ms)
+✔ failing real fixture reports FAIL and the missing attachment (22.255103ms)
+✔ report is standalone and print-ready (15.288128ms)
+✖ failure dominance holds across all supplied overall status values (0.894179ms)
+✖ overall report never claims PASS for a static inspection (0.865406ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 7
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 492.333206
+
+✖ failing tests:
+
+test at tests/report.test.js:53:1
+✖ failure dominance holds across all supplied overall status values (0.894179ms)
+  AssertionError [ERR_ASSERTION]: checks failure must dominate PASS
+      at TestContext.<anonymous> (file:///workspace/scratch/540db7307fec/restorelantern/tests/report.test.js:59:11)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: `<!doctype html>\n<html lang="en"><head><meta charset="utf-8">\n<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>RestoreLantern backup check report</title>\n<style>\n*{box-sizing:border-box}body{font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#111;margin:0 auto;padding:24px;max-width:960px}\nh1{font-size:24px;margin:0 0 4px}h2{font-size:17px;margin:0 0 8px}section{margin:0 0 20px}\n.notice{border:2px solid #111;padding:10px 12px;margin:12px 0}.notice ul{margin:6px 0 0;padding-left:20px}\n.badge{display:inline-block;border:1.5px solid #111;border-radius:4px;padding:1px 7px;font-size:12px;font-weight:700;letter-spacing:.4px}\n.fail{background:#ffe3d6}.pass{background:#dff3e8}.unverified{background:#fff1c9}\ndl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:0}dt{font-weight:700}dd{margin:0;overflow-wrap:anywhere;word-break:break-word}\n.check{border:1px solid #777;padding:8px 10px;margin:0 0 8px;break-inside:avoid;page-break-inside:avoid}.check h3{font-size:14px;margin:0 0 4px}.check p{margin:4px 0 0;overflow-wrap:anywhere}\ntable{width:100%;border-collapse:collapse;table-layout:fixed}th,td{border:1px solid #777;padding:5px 7px;text-align:left;vertical-align:top;overflow-wrap:anywhere;word-break:break-word}th{background:#eee}\n@media print{body{padding:0;max-width:none;font-size:11pt}section{break-inside:auto}h2{break-after:avoid;page-break-after:avoid}thead{display:table-header-group}tr,.check,.notice{break-inside:avoid;page-break-inside:avoid}.badge{background:none!important}@page{margin:14mm}}\n</style></head><body>\n<header><h1>RestoreLantern backup check report</h1>\n<p>Static check of a PocketBase backup archive. This is not a restore.</p></header>\n<section aria-labelledby="summary"><h2 id="summary">Summary</h2>\n<p>Overall: <span class="badge pass">PASS</span> No check failed. Application recovery is UNVERIFIED.</p>\n<dl><dt>Archive SHA-256</dt><dd>abababababababababababababababababababababababababababababababab</dd>\n<dt>Checked at</dt><dd>2026-12-04T10:00:00.000Z</dd>\n<dt>Checker version</dt><dd>0.1.0</dd>\n<dt>Report schema</dt><dd>1</dd>\n<dt>Records scanned</dt><dd>unknown</dd></dl></section>\n<section class="notice" aria-labelledby="warnings"><h2 id="warnings">Privacy and scope warnings</h2><ul>\n<li>Privacy: this report contains collection names, record IDs, field names and file names from the backup. Review it before sharing.</li>\n<li>Scope: only archive entries and the SQLite database were inspected. A PASS applies only to the check it is shown beside.</li>\n<li>Not verified: file contents, external (for example S3) storage, custom hooks, archive authenticity, version compatibility and a live restore. A missing entry may be stored externally.</li>\n<li>This report does not show that an application can be recovered from this backup.</li></ul></section>\n<section aria-labelledby="checks"><h2 id="checks">Checks</h2>\n<div class="check"><h3><span class="badge fail">FAIL</span> Database</h3><p>Integrity check</p></div></section>\n<section aria-labelledby="refs"><h2 id="refs">Attachment references</h2>\n<p>1 reference: 1 present, 0 missing. All references are listed.</p>\n<table><thead><tr><th>Collection</th><th>Record</th><th>Field</th><th>Filename</th><th>Archive entry</th></tr></thead><tbody>\n<tr><td>reports</td><td>r1</td><td>f</td><td>x.txt</td><td><span class="badge pass">PASS</span> Present</td></tr>\n</tbody></table></section>\n</body></html>\n`,
+    expected: /Overall: <span class="badge fail">FAIL<\/span>/,
+    operator: 'match',
+    diff: 'simple'
+  }
+
+test at tests/report.test.js:64:1
+✖ overall report never claims PASS for a static inspection (0.865406ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /Overall: <span class="badge unverified">UNVERIFIED<\/span>/. Input:
+  
+  '<!doctype html>\n' +
+    '<html lang="en"><head><meta charset="utf-8">\n' +
+    `<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">\n` +
+    '<meta name="viewport" content="width=device-width, initial-scale=1">\n' +
+    '<title>RestoreLantern backup check report</title>\n' +
+    '<style>\n' +
+    '*{box-sizing:border-box}body{font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#111;margin:0 auto;padding:24px;max-width:960px}\n' +
+    'h1{font-size:24px;margin:0 0 4px}h2{font-size:17px;margin:0 0 8px}section{margin:0 0 20px}\n' +
+    '.notice{border:2px solid #111;padding:10px 12px;margin:12px 0}.notice ul{margin:6px 0 0;padding-left:20px}\n' +
+    '.badge{display:inline-block;border:1.5px solid #111;border-radius:4px;padding:1px 7px;font-size:12px;font-weight:700;letter-spacing:.4px}\n' +
+    '.fail{background:#ffe3d6}.pass{background:#dff3e8}.unverified{background:#fff1c9}\n' +
+    'dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:0}dt{font-weight:700}dd{margin:0;overflow-wrap:anywhere;word-break:break-word}\n' +
+    '.check{border:1px solid #777;padding:8px 10px;margin:0 0 8px;break-inside:avoid;page-break-inside:avoid}.check h3{font-size:14px;margin:0 0 4px}.check p{margin:4px 0 0;overflow-wrap:anywhere}\n' +
+    'table{width:100%;border-collapse:collapse;table-layout:fixed}th,td{border:1px solid #777;padding:5px 7px;text-align:left;vertical-align:top;overflow-wrap:anywhere;word-break:break-word}th{background:#eee}\n' +
+    '@media print{body{padding:0;max-width:none;font-size:11pt}section{break-inside:auto}h2{break-after:avoid;page-break-after:avoid}thead{display:table-header-group}tr,.check,.notice{break-inside:avoid;page-break-inside:avoid}.badge{background:none!important}@page{margin:14mm}}\n' +
+    '</style></head><body>\n' +
+    '<header><h1>RestoreLantern backup check report</h1>\n' +
+    '<p>Static check of a PocketBase backup archive. This is not a restore.</p></header>\n' +
+    '<section aria-labelledby="summary"><h2 id="summary">Summary</h2>\n' +
+    '<p>Overall: <span class="badge pass">PASS</span> No check failed. Application recovery is UNVERIFIED.</p>\n' +
+    '<dl><dt>Archive SHA-256</dt><dd>abababababababababababababababababababababababababababababababab</dd>\n' +
+    '<dt>Checked at</dt><dd>2026-12-04T10:00:00.000Z</dd>\n' +
+    '<dt>Checker version</dt><dd>0.1.0</dd>\n' +
+    '<dt>Report schema</dt><dd>1</dd>\n' +
+    '<dt>Records scanned</dt><dd>unknown</dd></dl></section>\n' +
+    '<section class="notice" aria-labelledby="warnings"><h2 id="warnings">Privacy and scope warnings</h2><ul>\n' +
+    '<li>Privacy: this report contains collection names, record IDs, field names and file names from the backup. Review it before sharing.</li>\n' +
+    '<li>Scope: only archive entries and the SQLite database were inspected. A PASS applies only to the check it is shown beside.</li>\n' +
+    '<li>Not verified: file contents, external (for example S3) storage, custom hooks, archive authenticity, version compatibility and a live restore. A missing entry may be stored externally.</li>\n' +
+    '<li>This report does not show that an application can be recovered from this backup.</li></ul></section>\n' +
+    '<section aria-labelledby="checks"><h2 id="checks">Checks</h2>\n' +
+    '<div class="check"><h3><span class="badge pass">PASS</span> Database</h3><p>ok</p></div></section>\n' +
+    '<section aria-labelledby="refs"><h2 id="refs">Attachment references</h2>\n' +
+    '<p>No attachment references were found in the scanned collections.</p></section>\n' +
+    '</body></html>\n'
+  
+      at TestContext.<anonymous> (file:///workspace/scratch/540db7307fec/restorelantern/tests/report.test.js:66:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: `<!doctype html>\n<html lang="en"><head><meta charset="utf-8">\n<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>RestoreLantern backup check report</title>\n<style>\n*{box-sizing:border-box}body{font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#111;margin:0 auto;padding:24px;max-width:960px}\nh1{font-size:24px;margin:0 0 4px}h2{font-size:17px;margin:0 0 8px}section{margin:0 0 20px}\n.notice{border:2px solid #111;padding:10px 12px;margin:12px 0}.notice ul{margin:6px 0 0;padding-left:20px}\n.badge{display:inline-block;border:1.5px solid #111;border-radius:4px;padding:1px 7px;font-size:12px;font-weight:700;letter-spacing:.4px}\n.fail{background:#ffe3d6}.pass{background:#dff3e8}.unverified{background:#fff1c9}\ndl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:0}dt{font-weight:700}dd{margin:0;overflow-wrap:anywhere;word-break:break-word}\n.check{border:1px solid #777;padding:8px 10px;margin:0 0 8px;break-inside:avoid;page-break-inside:avoid}.check h3{font-size:14px;margin:0 0 4px}.check p{margin:4px 0 0;overflow-wrap:anywhere}\ntable{width:100%;border-collapse:collapse;table-layout:fixed}th,td{border:1px solid #777;padding:5px 7px;text-align:left;vertical-align:top;overflow-wrap:anywhere;word-break:break-word}th{background:#eee}\n@media print{body{padding:0;max-width:none;font-size:11pt}section{break-inside:auto}h2{break-after:avoid;page-break-after:avoid}thead{display:table-header-group}tr,.check,.notice{break-inside:avoid;page-break-inside:avoid}.badge{background:none!important}@page{margin:14mm}}\n</style></head><body>\n<header><h1>RestoreLantern backup check report</h1>\n<p>Static check of a PocketBase backup archive. This is not a restore.</p></header>\n<section aria-labelledby="summary"><h2 id="summary">Summary</h2>\n<p>Overall: <span class="badge pass">PASS</span> No check failed. Application recovery is UNVERIFIED.</p>\n<dl><dt>Archive SHA-256</dt><dd>abababababababababababababababababababababababababababababababab</dd>\n<dt>Checked at</dt><dd>2026-12-04T10:00:00.000Z</dd>\n<dt>Checker version</dt><dd>0.1.0</dd>\n<dt>Report schema</dt><dd>1</dd>\n<dt>Records scanned</dt><dd>unknown</dd></dl></section>\n<section class="notice" aria-labelledby="warnings"><h2 id="warnings">Privacy and scope warnings</h2><ul>\n<li>Privacy: this report contains collection names, record IDs, field names and file names from the backup. Review it before sharing.</li>\n<li>Scope: only archive entries and the SQLite database were inspected. A PASS applies only to the check it is shown beside.</li>\n<li>Not verified: file contents, external (for example S3) storage, custom hooks, archive authenticity, version compatibility and a live restore. A missing entry may be stored externally.</li>\n<li>This report does not show that an application can be recovered from this backup.</li></ul></section>\n<section aria-labelledby="checks"><h2 id="checks">Checks</h2>\n<div class="check"><h3><span class="badge pass">PASS</span> Database</h3><p>ok</p></div></section>\n<section aria-labelledby="refs"><h2 id="refs">Attachment references</h2>\n<p>No attachment references were found in the scanned collections.</p></section>\n</body></html>\n`,
+    expected: /Overall: <span class="badge unverified">UNVERIFIED<\/span>/,
+    operator: 'match',
+    diff: 'simple'
+  }

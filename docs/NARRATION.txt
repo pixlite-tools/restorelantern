@@ -1,0 +1,15 @@
+Your database can be healthy while the files it points to are missing. RestoreLantern makes that gap visible before you rely on a PocketBase backup.
+
+This tool is for developers and small agencies maintaining PocketBase applications. It inspects a backup inside a browser worker. The backup stays on your device. No account or artificial intelligence service is needed to run the check.
+
+Here is a real PocketBase backup containing synthetic data. The database passes SQLite integrity checking, and its referenced attachment is present. Notice that complete application recovery still remains unverified. A passing check is not a promise that a restore will work.
+
+Now inspect the second example. It contains exactly the same database, but we removed one attachment from its ZIP archive. SQLite still passes. The attachment check fails and names the collection, record, field and missing file.
+
+Download a JSON report for structured evidence, or the standalone HTML report for printing and handover. Both include the archive fingerprint, checker version, check time and individual results. The HTML lists every reference and warns you to review filenames and record identifiers before sharing it.
+
+Kiro built that printable-report feature from requirements, design and tasks. Independent review exposed two failures in how the report combined statuses. Kiro corrected the implementation: any failed check or attachment dominates, and a static inspection never claims overall recovery success. All twenty-one tests now pass.
+
+RestoreLantern combines ZIP inspection, SQLite WebAssembly and PocketBase storage references in one local workflow. This release is validated against PocketBase zero point thirty-six point one. External storage, file contents, custom hooks and a live restore still need separate verification.
+
+A healthy database is only part of the picture. Check the attachments too.

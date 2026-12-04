@@ -1,0 +1,61 @@
+(node:46) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:46) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=8
+[tool] List Directory
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=62
+Fix the code.
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=120
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=312
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+`renderReport` now lets any FAIL win, and otherwise always shows overall UNVERIFIED. `npm test` passes 21 of 21, and `npm run build` succeeds.
+
+- **Code:** In `src/report.js`, the overall status is FAIL if the supplied `result.status`, any check, or any file reference is FAIL. In every other case it is UNVERIFIED, including when PASS was supplied. PASS badges still appear next to individual checks and references. I didn't touch the escaping, the recovery disclaimers or the `status()` allowlist.
+- **Specs:** I updated the three files in `.kiro/specs/printable-report/`.
+  - `requirements.md` has a new criterion 4a for failure dominance and no overall PASS.
+  - `design.md` has a new "Overall status derivation" section and the two regression tests added to its test list.
+  - `tasks.md` has a new task 8, checked off, that cites `qa/report-audit-before-fix.txt` (7 pass, 2 fail) as the before-fix evidence.
+- **Test evidence:** The full `npm test` output is saved in `qa/report-audit-after-fix.txt`. The two appended regression tests, failure dominance and no overall PASS, were red before the change and are green now.
+
+I didn't edit `main.js`, `style.css`, `index.html` or the core scanner. I ran no browser tests and installed no packages. Task 7 (manual browser check of the download button and print preview) is still open for the owner.[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=96
+
